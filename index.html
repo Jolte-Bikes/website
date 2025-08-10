@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jolte‑Bikes — Coming Soon</title>
+  <meta name="description" content="E-bike & e-scooter rentals for parks. Jolte‑Bikes is launching soon.">
+  <meta property="og:title" content="Jolte‑Bikes — Coming Soon">
+  <meta property="og:description" content="E-bike & e-scooter rentals for parks. Jolte‑Bikes is launching soon.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://jolte-bikes.com/assets/og-card.png">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="wrap" role="main">
+    <header class="brand">
+      <img src="assets/logo.svg" alt="Jolte‑Bikes logo" class="logo" width="72" height="72">
+      <h1>Jolte‑Bikes</h1>
+      <p class="tagline">Electric bike & scooter rentals for parks</p>
+    </header>
+
+    <section class="card">
+      <h2>Coming soon</h2>
+      <p>We’re gearing up to launch e‑bike and e‑scooter rentals designed for park adventures.</p>
+      <p>For more info, email <a class="email" href="mailto:info@jolte-bikes.com">info@jolte-bikes.com</a>.</p>
+      <div class="chips">
+        <span class="chip">Eco‑friendly</span>
+        <span class="chip">Family‑friendly</span>
+        <span class="chip">Park‑ready</span>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Jolte‑Bikes</p>
+    </footer>
+  </main>
+
+  <div class="bg">
+    <div class="grad"></div>
+    <svg class="scene" viewBox="0 0 800 300" aria-hidden="true">
+      <defs>
+        <linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="currentColor" stop-opacity="0.9"/>
+          <stop offset="100%" stop-color="currentColor" stop-opacity="0.5"/>
+        </linearGradient>
+      </defs>
+      <!-- simple rolling hills and trees -->
+      <path d="M0,220 C150,180 250,240 400,210 C600,170 650,250 800,220 L800,300 L0,300 Z" class="hill"/>
+      <g class="tree" transform="translate(120,170)">
+        <rect x="-4" y="10" width="8" height="30" class="trunk"></rect>
+        <circle r="18" class="crown"></circle>
+      </g>
+      <g class="tree" transform="translate(680,180) scale(1.2)">
+        <rect x="-4" y="10" width="8" height="30" class="trunk"></rect>
+        <circle r="18" class="crown"></circle>
+      </g>
+      <!-- minimal e-bike silhouette -->
+      <g class="bike" transform="translate(400,210)">
+        <circle cx="-70" cy="20" r="22" class="wheel"/>
+        <circle cx="30" cy="20" r="22" class="wheel"/>
+        <path d="M-70,20 l35,-15 20,30 20,-35 10,0" class="frame"/>
+        <path d="M-10,0 l15,-10" class="bar"/>
+        <circle cx="-15" cy="5" r="4" class="motor"/>
+      </g>
+    </svg>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
